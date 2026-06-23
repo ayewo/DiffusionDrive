@@ -47,3 +47,5 @@ protobuf==4.25.3
 
 notebook
 timm
+einops==0.8.2  # Used in DiffusionDrive conditional U-Net (Rearrange)
+diffusers==0.27.2  # Provides DDIMScheduler for the DiffusionDrive planner
